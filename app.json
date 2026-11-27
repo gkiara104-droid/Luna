@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Luna",
+    "slug": "luna-sueno",
+    "scheme": "luna",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#1B1340",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B1340"
+    },
+    "android": {
+      "package": "com.luna.sueno",
+      "adaptiveIcon": {
+        "backgroundColor": "#1B1340",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.health.READ_SLEEP",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.VIBRATE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.RECEIVE_BOOT_COMPLETED"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-health-connect",
+      "expo-audio",
+      [
+        "expo-notifications",
+        { "color": "#B79CE8" }
+      ],
+      [
+        "expo-build-properties",
+        { "android": { "minSdkVersion": 26 } }
+      ]
+    ],
+    "experiments": { "typedRoutes": false }
+  }
+}
